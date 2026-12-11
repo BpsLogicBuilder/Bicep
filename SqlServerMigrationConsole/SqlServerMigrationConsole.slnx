@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Contoso.BSL.AutoMapperProfiles/Contoso.BSL.AutoMapperProfiles.csproj" />
+  <Project Path="Contoso.Contexts/Contoso.Contexts.csproj" />
+  <Project Path="Contoso.Data/Contoso.Data.csproj" />
+  <Project Path="Contoso.Domain/Contoso.Domain.csproj" />
+  <Project Path="Contoso.Repositories/Contoso.Repositories.csproj" />
+  <Project Path="Contoso.Stores/Contoso.Stores.csproj" />
+  <Project Path="SqlServerMigrationConsole/SqlServerMigrationConsole.csproj" />
+</Solution>
